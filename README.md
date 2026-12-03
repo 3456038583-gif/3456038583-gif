@@ -76,14 +76,14 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=3456038583-gif&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github&theme=github_dark&cache_seconds=21600" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=3456038583-gif&show_icons=true&hide_border=true&bg_color=00000000&title_color=0969DA&icon_color=0969DA&text_color=24292F&rank_icon=github&cache_seconds=21600" />
-  <img src="https://github-readme-stats.vercel.app/api?username=3456038583-gif&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub Stats" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=3456038583-gif&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github&theme=github_dark&cache_seconds=21600" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=3456038583-gif&show_icons=true&hide_border=true&bg_color=00000000&title_color=0969DA&icon_color=0969DA&text_color=24292F&rank_icon=github&cache_seconds=21600" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=3456038583-gif&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub Stats" height="165" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=3456038583-gif&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9&langs_count=8&theme=github_dark&cache_seconds=21600" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=3456038583-gif&layout=compact&hide_border=true&bg_color=00000000&title_color=0969DA&text_color=24292F&langs_count=8&cache_seconds=21600" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=3456038583-gif&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=3456038583-gif&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9&langs_count=8&theme=github_dark&cache_seconds=21600" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=3456038583-gif&layout=compact&hide_border=true&bg_color=00000000&title_color=0969DA&text_color=24292F&langs_count=8&cache_seconds=21600" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=3456038583-gif&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" height="165" />
 </picture>
 </p>
 
@@ -97,9 +97,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=3456038583-gif&bg_color=00000000&color=C9D1D9&line=58A6FF&point=58A6FF&area=true&hide_border=true&custom_title=Contribution%20Graph" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=3456038583-gif&bg_color=00000000&color=24292F&line=0969DA&point=0969DA&area=true&hide_border=true&custom_title=Contribution%20Graph" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=3456038583-gif&hide_border=true&area=true" alt="Contribution Graph" width="92%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=3456038583-gif&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=3456038583-gif&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=3456038583-gif&theme=github" alt="Contribution Graph" width="92%" />
 </picture>
 </p>
 
